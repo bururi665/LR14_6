@@ -1,0 +1,39 @@
+# артефакты сборки и окружения — в репозиторий не попадают
+*.exe
+*.dll
+*.so
+*.pyd
+*.pdb
+*.pyc
+__pycache__/
+.venv/
+venv/
+target/
+Cargo.lock
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# локальные данные и секреты
+.env
+*.db
+*.log
+logs/
+data/
+output/
+
+# бинарники Go, собранные командой `go build` без -o
+/go/calculator/calculator
+/go/httpserver/httpserver
+/agents/agents
+/collector/collector
+/collector/mockserver
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
